@@ -233,6 +233,7 @@ body {
   display: flex;
   align-items: center;
   gap: clamp(20px, 3vw, 48px);
+  margin-right: 70px;
 }
 
 .nav-links a {
@@ -286,7 +287,7 @@ body {
   position: relative;
   z-index: 4;
   width: min(620px, 48%);
-  /* margin-left: max(7%, calc((100vw - 1280px)/2)); */
+  margin-left: max(7%, calc((100vw - 1280px)/2));
   padding-top: clamp(28px, 5vh, 75px);
 }
 
@@ -364,7 +365,7 @@ body {
   gap: 18px;
   margin-top: 33px;
   align-items: center;
-  margin-left: 150px;
+  margin-left: 10px;
 }
 
 .button {

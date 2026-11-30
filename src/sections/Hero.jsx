@@ -28,7 +28,7 @@ export default function Hero() {
 
 
         <div className="hero-copy">
-          <p className="eyebrow"><strong>SSUET</strong><i /> Department of Computer Science</p>
+          <p className="eyebrow"><strong>SSUET</strong><i /> DOCS & IT</p>
           <h1>SMEC<span>’27</span></h1>
           <p className="tagline">SPEED <b>|</b> MIND <b>|</b> EXECUTION <b>|</b> COMPETITION</p>
           <p className="hero-description">
@@ -38,7 +38,7 @@ export default function Hero() {
           </p>
           <div className="hero-actions">
             <a className="button button-gold" href="#events">Explore SMEC <span>↗</span></a>
-            <a className="button button-outline" href="#intro"><span className="play">▶</span> Watch Intro</a>
+            {/* <a className="button button-outline" href="#intro"><span className="play">▶</span> Watch Intro</a> */}
           </div>
         </div>
 

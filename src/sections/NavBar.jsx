@@ -7,7 +7,7 @@ const navItems = [
   { name: "Events", path: "/events" },
   { name: "Teams", path: "/teams" },
 
-  { name: "Gallery", path: "/gallery" },
+  // { name: "Gallery", path: "/gallery" },
   { name: "Contact", path: "/contact" }
 ]
 
@@ -63,9 +63,9 @@ export default function NavBar() {
         ))}
       </nav>
 
-      <Link className="nav-register" to="/#register" onClick={closeMenu}>
+      {/* <Link className="nav-register" to="/#register" onClick={closeMenu}>
         Register <span aria-hidden="true">↗</span>
-      </Link>
+      </Link> */}
 
     </header>
   )
