@@ -1,12 +1,12 @@
 import React, { useState } from 'react'
 import { NavLink, Link } from 'react-router-dom'
-import logo from '../assets/smeclogo.png'
+import logo from '../assets/smeclogo.webp'
 
 const navItems = [
   { name: "Home", path: "/", end: true },
   { name: "Events", path: "/events" },
   { name: "Teams", path: "/teams" },
-
+  { name: "History", path: "/history" },
   // { name: "Gallery", path: "/gallery" },
   { name: "Contact", path: "/contact" }
 ]

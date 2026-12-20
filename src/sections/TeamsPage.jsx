@@ -12,42 +12,42 @@ const upperHierarchy = [
   {
     name: "Abdul Rehman Qaimkhani",
     role: "President",
-    image: "president without outline.png",
+    image: "qaimkhani.png",
     intro:
       "Guiding the vision of SMEC’27 with leadership, thoughtful decisions, and a clear direction. Bringing people together to turn ambitious ideas into an unforgettable experience.",
   },
   {
     name: "Ali Anwer",
     role: "Vice President",
-    image: "president with outline .png",
+    image: "alianwar.png",
     intro:
       "Supporting the team at every step, keeping ideas moving, and turning plans into action. Helping drive the energy and execution behind this season of SMEC.",
   },
   {
     name: "Hammad Faisal",
     role: "General Secretary",
-    image: "president without outline blur.png",
+    image: "hammad.png",
     intro:
       "Bringing structure to ideas through careful planning and coordination. Keeping teams aligned and ensuring every detail contributes to a smooth event experience.",
   },
   {
     name: "Agha Abdul Raafay",
     role: "Executive Secretary",
-    image: "treasurer.png",
+    image: "raafay.png",
     intro:
       "Connecting planning with execution through focused coordination and organised workflows. Helping every part of the SMEC journey move forward seamlessly.",
   },
   {
     name: "Umar Danish",
     role: "Treasurer",
-    image: "treasurer.png",
+    image: "umardanish.png",
     intro:
       "Overseeing financial planning and keeping resources organised. Making sure the financial side of SMEC’27 supports the team's goals and smooth execution.",
   },
   {
     name: "Zayan Khan",
     role: "Brand Ambassador",
-    image: "brand-ambassador.png",
+    image: "zayan.png",
     intro:
       "Representing the spirit of SMEC’27 and bringing its energy to the wider community. Helping build excitement and connect people with this season's experience.",
   },

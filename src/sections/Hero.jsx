@@ -1,5 +1,5 @@
 import "../App.css";
-import logo from "../assets/smeclogo.png";
+import logo from "../assets/smeclogo.webp";
 
 function SmecEmblem() {
   return (

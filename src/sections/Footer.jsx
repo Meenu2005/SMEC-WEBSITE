@@ -1,6 +1,6 @@
 
 import { Link } from "react-router-dom";
-import smecLogo from "../assets/smeclogo.png";
+import smecLogo from "../assets/smeclogo.webp";
 import cacLogo from "../assets/caclogo.png";
 import "./Footer.css";
 
