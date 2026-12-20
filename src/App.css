@@ -82,6 +82,17 @@ body {
   margin-inline: auto;
 }
 
+.ssuetlogo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  padding: 0;
+  display: inline;
+  bottom: -7vh;
+  position: relative;
+
+}
+
 .smec-surface-dark {
   background: var(--smec-navy);
   color: var(--smec-white);

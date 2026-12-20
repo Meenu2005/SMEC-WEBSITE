@@ -1,6 +1,6 @@
 import "../App.css";
 import logo from "../assets/smeclogo.webp";
-
+import ssuet from "../assets/ssuet.png";
 function SmecEmblem() {
   return (
     <img
@@ -28,7 +28,7 @@ export default function Hero() {
 
 
         <div className="hero-copy">
-          <p className="eyebrow"><strong>SSUET</strong><i /> DOCS & IT</p>
+          <p className="eyebrow"><img src={ssuet} alt="ssuet" className="ssuetlogo" /><strong>SSUET</strong><i /> DOCS & IT</p>
           <h1>SMEC<span>’27</span></h1>
           <p className="tagline">SPEED <b>|</b> MIND <b>|</b> EXECUTION <b>|</b> COMPETITION</p>
           <p className="hero-description">
