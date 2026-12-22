@@ -14,8 +14,9 @@ function HomePage() {
   return <>
 
     <Hero />
-    <EventsPreview />
     <FacebookVideoSection />
+    <EventsPreview />
+    <SponsorsTicker />
     <TeamPreview />
   </>;
 }
@@ -30,7 +31,7 @@ export default function App() {
       <Route path="/teams" element={<TeamsPage />} />
       <Route path="/history" element={<History />} />
     </Routes>
-    <SponsorsTicker />
+
     <Footer />
   </BrowserRouter>)
     ;

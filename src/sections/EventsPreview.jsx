@@ -74,7 +74,7 @@ export default function EventsPreview() {
       <div className="events-section__top">
         <div className="events-section__intro">
           <p className="section-kicker">
-            <span /> THE COMPETITION <span />
+            <span />THE COMPETITION<span />
           </p>
 
           <h2>
