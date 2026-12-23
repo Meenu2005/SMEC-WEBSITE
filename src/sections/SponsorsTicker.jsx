@@ -43,23 +43,35 @@ export default function SponsorsTicker() {
           </p>
         </div>
 
-        <div className="sponsors-wall">
-          {sponsors.map((sponsor, index) => (
+      </div>
+
+      <div className="sponsors-marquee">
+        <div className="sponsors-track">
+
+          {[0, 1].map((group) => (
             <div
-              className={`sponsor-wall-block sponsor-block-${index + 1}`}
-              key={sponsor.name}
+              className="sponsors-group"
+              key={group}
+              aria-hidden={group === 1 ? "true" : undefined}
             >
-              <div className="sponsor-wall-inner">
-                <img
-                  src={sponsor.logo}
-                  alt={sponsor.name}
-                  loading="lazy"
-                />
-              </div>
+              {sponsors.map((sponsor, index) => (
+                <div
+                  className={`sponsor-wall-block sponsor-block-${index + 1}`}
+                  key={`${group}-${sponsor.name}`}
+                >
+                  <div className="sponsor-wall-inner">
+                    <img
+                      src={sponsor.logo}
+                      alt={group === 0 ? sponsor.name : ""}
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              ))}
             </div>
           ))}
-        </div>
 
+        </div>
       </div>
     </section>
   );
